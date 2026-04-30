@@ -1,0 +1,12 @@
+{
+  "name": "hr-demo",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "dev:api": "cd server && ./.venv/bin/python -m uvicorn app.main:app --reload --port 8000",
+    "dev": "concurrently -k \"npm run dev:web\" \"npm run dev:api\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

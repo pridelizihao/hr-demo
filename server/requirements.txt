@@ -1,0 +1,5 @@
+fastapi
+httpx
+python-jose[cryptography]
+sqlalchemy
+uvicorn

@@ -1,0 +1,15 @@
+# 虚拟环境
+.venv/
+.env
+
+# 数据库
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+web/dist/
+
+# Python
+__pycache__/
+
